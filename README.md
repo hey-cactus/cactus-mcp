@@ -30,7 +30,9 @@ In Cursor, add this to `.cursor/mcp.json`:
 }
 ```
 
-You need a Cactus team with a product built from a GitHub repository. Cactus is about to launch; its closed beta started on 16 Oct 2026. Join the waitlist at [https://heycactus.ai](https://heycactus.ai/?utm_source=github.com&utm_medium=referral&utm_campaign=cactus-mcp-readme).
+You need a Cactus team with a product built from a GitHub repository. Cactus is about to launch, and sign-ups are open: every team gets 14 days of Pro free, with no card needed. Start free at [https://heycactus.ai](https://heycactus.ai/?utm_source=github.com&utm_medium=referral&utm_campaign=cactus-mcp-readme).
+
+Pro is 145 USD a month with 1,000 answers, and Starter is 45 USD a month with 200. The first 50 teams that join by January 31, 2027 pay 100 and 35 USD a month for their first 12 months. Plans: [https://heycactus.ai/pricing](https://heycactus.ai/pricing?utm_source=github.com&utm_medium=referral&utm_campaign=cactus-mcp-readme).
 
 ## Tools
 
