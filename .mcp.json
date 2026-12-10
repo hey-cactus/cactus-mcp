@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "cactus": {
+      "type": "http",
       "url": "https://mcp.heycactus.ai/mcp"
     }
   }

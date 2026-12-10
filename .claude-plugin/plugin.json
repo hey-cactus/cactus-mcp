@@ -1,12 +1,20 @@
 {
   "name": "cactus",
+  "displayName": "Cactus",
   "version": "1.0.3",
-  "description": "Create your product's docs and help center from your code, keep them up to date with every release, and answer your customers' questions. Set up Cactus, see what shipped, and ask how your product works from Claude Code.",
+  "description": "Keep your product's help site, changelog, and support answers matched to its code. Set up Cactus, see what shipped, and ask how your product works from Claude Code.",
   "author": {
     "name": "Cactus Labs Inc.",
+    "email": "support@heycactus.ai",
     "url": "https://heycactus.ai"
   },
   "homepage": "https://heycactus.ai/mcp",
   "repository": "https://github.com/hey-cactus/cactus-mcp",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": ["mcp", "help-center", "documentation", "customer-support", "changelog"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://heycactus.ai/mcp",
+  "supportUrl": "https://heycactus.ai/contact",
+  "privacyPolicyUrl": "https://heycactus.ai/privacy",
+  "termsOfServiceUrl": "https://heycactus.ai/terms"
 }
