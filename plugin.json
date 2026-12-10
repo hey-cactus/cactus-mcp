@@ -1,0 +1,18 @@
+{
+  "name": "cactus",
+  "displayName": "Cactus",
+  "version": "1.0.3",
+  "description": "Create your product's docs and help center from your code, keep them up to date with every release, and answer your customers' questions. Set up Cactus, see what shipped, and ask how your product works from Antigravity.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Set up Cactus for this GitHub repository",
+    "What shipped in the last two weeks?",
+    "Search the help center for how a feature works"
+  ],
+  "author": {
+    "name": "Cactus Labs Inc.",
+    "url": "https://heycactus.ai"
+  },
+  "homepage": "https://heycactus.ai/mcp",
+  "repository": "https://github.com/hey-cactus/cactus-mcp"
+}

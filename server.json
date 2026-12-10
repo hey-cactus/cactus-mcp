@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.heycactus/cactus",
   "title": "Cactus",
-  "description": "Search and ask your product's help pages, product map and support conversations in Cactus.",
+  "description": "Set up Cactus, see what shipped, and ask how your product works from your AI app.",
   "repository": {
     "url": "https://github.com/hey-cactus/cactus-mcp",
     "source": "github"
   },
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://heycactus.ai/mcp",
   "remotes": [
     {
