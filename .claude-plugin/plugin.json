@@ -12,7 +12,7 @@
   "repository": "https://github.com/hey-cactus/cactus-mcp",
   "license": "MIT",
   "keywords": ["mcp", "help-center", "documentation", "customer-support", "changelog"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://heycactus.ai/mcp",
   "supportUrl": "https://heycactus.ai/contact",
   "privacyPolicyUrl": "https://heycactus.ai/privacy",
