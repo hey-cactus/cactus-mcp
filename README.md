@@ -12,8 +12,6 @@
 
 New here? Connect Cactus and say "Set up Cactus for my product." Free for 14 days, no card.
 
-Moving from Intercom or Mintlify? Sign up by January 31, 2027 for extra perks and free migration support.
-
 This repository holds no server code. It lists Cactus's hosted MCP server: how to connect, the tools it offers, and the manifests that plugin and MCP directories read.
 
 ## Connect
