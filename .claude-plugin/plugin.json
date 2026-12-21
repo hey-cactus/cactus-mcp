@@ -1,8 +1,8 @@
 {
   "name": "cactus",
   "displayName": "Cactus",
-  "version": "1.0.3",
-  "description": "Keep your product's help site, changelog, and support answers matched to its code. Set up Cactus, see what shipped, and ask how your product works from Claude Code.",
+  "version": "1.0.4",
+  "description": "Writes and updates your help center from your code, and answers your customers and their agents.",
   "author": {
     "name": "Cactus Labs Inc.",
     "email": "support@heycactus.ai",

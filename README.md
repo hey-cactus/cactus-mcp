@@ -1,6 +1,18 @@
 # Cactus MCP server
 
-Cactus ([heycactus.ai](https://heycactus.ai/?utm_source=github.com&utm_medium=referral&utm_campaign=cactus-mcp-readme)) learns a product from its codebase, answers its customers live, and keeps its help site and changelog in step with the code. Its MCP server lets your team reach that knowledge from Claude, Claude Code, ChatGPT, Grok Build, Antigravity, VS Code, or any other MCP client.
+**Writes and updates your help center from your code, and answers your customers and their agents.**
+
+[Cactus](https://heycactus.ai/?utm_source=github.com&utm_medium=referral&utm_campaign=cactus-mcp-readme) learns your product from the code and explains it to anyone who asks: your customers, your team, and the AI agents working for them.
+
+- **Help center.** Written from your code, on your own domain, and updated when you ship.
+- **Messenger.** A chat for your site that answers customers and brings in your team when it should.
+- **MCP server.** Your customers' agents can ask how your product works. Yours can set Cactus up and run it.
+- **Changelog.** What you shipped, written up for the people who use it.
+- **Inbox.** Every conversation in one place, for you to read, answer or hand over.
+
+New here? Connect Cactus and say "Set up Cactus for my product." Free for 14 days, no card.
+
+Moving from Intercom or Mintlify? Sign up by January 31, 2027 for extra perks and free migration support.
 
 This repository holds no server code. It lists Cactus's hosted MCP server: how to connect, the tools it offers, and the manifests that plugin and MCP directories read.
 
