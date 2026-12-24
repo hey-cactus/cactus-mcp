@@ -1,7 +1,7 @@
 {
   "name": "cactus",
   "displayName": "Cactus",
-  "version": "1.0.4",
+  "version": "1.1.0",
   "description": "Writes and updates your help center from your code, and answers your customers and their agents.",
   "author": {
     "name": "Cactus Labs Inc.",

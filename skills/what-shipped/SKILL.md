@@ -3,20 +3,20 @@ name: what-shipped
 description: How to answer what shipped, what changed, or what is new in the product over a period, from its dated record of releases. Use it when someone asks what changed since a date or over a period.
 ---
 
-The person wants the dated record of change, not a description of how the product works today. Use this skill when they ask what changed in the product over time. When they ask how to do something, answer as you normally would.
+The person wants the dated record of change, not how the product works today.
 
-1. Work out the window from their words. A named period ("last two weeks", "since March", "in Q2") becomes `since` and `until` as ISO dates, counted from today. A month, season, or quarter named without a year is the latest one up to today. A period that runs to now, such as the last 48 hours, is `since` at now minus that period, with `until` left out. When they ask what changed since they last asked, visited, or logged in, and you know that moment, pass it as `since` and leave `until` out. With no period named, leave both out and read the newest weeks. Never invent dates. If the tool returns an error, call it again with no `since` and no `until`.
+1. Work out the period from their words, counting from today. "Since March", "the last two weeks", and what changed since a visit whose date you know take `since` alone. A month, season, or quarter named without a year is the latest one up to today. With no period named, leave `since` and `until` out. Never invent a date.
 
-2. Call `read_timeline` once. Leave `page` out unless they named one help page. The product's own name, the product as a whole, and words for everything ("all releases", "everything") are not pages.
+2. Call `get_changelog` once. Give `page` only when they name one help page. The product's own name and words for everything are not pages.
 
-3. Read the result before the releases. A week with no release is a week nothing reached the product's readers in, or one not written yet. The week still running is never written. No releases in the window is not the same as nothing shipped. Say that no release is written for that window. Once `read_timeline` has returned, never tell the person you could not read the record.
+3. When no week comes back, no release is written for that period. Say that, not that nothing shipped, and never that you could not read the record. The week still running may not be written yet.
 
-4. Write the lede, and only the lede. The record lays itself out. Every release in the window is there, newest first, with its week, kind, title, summary, changes, and pages. One or two sentences say what changed for this reader over the window, in the releases' own terms. The lede does not repeat the window, a release, a date, or a fix. Never add a release, a date, or a benefit the record does not state.
+4. Open with one or two sentences on what changed for this reader, in the record's own terms. Leave the period, the releases, the dates, and the fixes to the record.
 
-5. Hand the record over. Where the client draws `read_timeline`'s view, the person already sees the record under your lede. Do not repeat it. Where the client draws nothing, or you cannot tell, give the person the markdown `read_timeline` returned, after your lede, as it came back: its headings, lists, links, and its line about older weeks.
+5. Hand the record over under them, as it came. Where the client draws it, the person already sees it: add nothing. Where it draws nothing, or you cannot tell, write out every week, newest first, with each change, smaller change, and link, in the record's own words. Never add a release, a date, or a benefit it does not state.
 
-6. When the result's `older` is set, the person can read the weeks before it. Call `read_timeline` again with `until` set to `older`. Never tell them that is all that shipped.
+6. When `older` is set, say there are earlier weeks. To read them, call again with `until` set to `older`. Never say this is all that shipped.
 
-7. A follow-up ("and before that?", "only billing") is a new call with a moved window or a page, never a rewrite of the last answer.
+7. A follow-up ("and before that?", "only billing") is a new call, never a rewrite of the last answer.
 
-On the team server, the record is the team's release, which can hold more than the public What's new shows. If the person asks what customers made of a change, and `search_conversations` is available, search the same window. If they ask why or how it was made, and `ask` is available, ask with the change and the window named. Say which of those you read. When they ask why, answer from the descriptions and say so.
+For a teammate, the record is the team's own, and can say more than customers see. If they ask what customers made of a change, read the same period with `list_conversations`. If anyone asks why or how a change was made, call `ask` with the change and the period named. Say which of those you read.
